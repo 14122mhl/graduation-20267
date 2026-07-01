@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>力学展品探究助手 - 宁夏科技馆</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- 顶部标题 -->
+    <header>
+        <h1>🔬 力学展品探究助手</h1>
+        <p>宁夏科技馆 · 探究式学习智能体</p>
+    </header>
+
+    <!-- 主体内容 -->
+    <main>
+        <!-- 左侧：展品列表 -->
+        <section class="exhibit-panel">
+            <h2>🏛️ 展品列表</h2>
+            <div id="exhibit-list"></div>
+        </section>
+
+        <!-- 中间：展品详情 + 探究区 -->
+        <section class="explore-panel">
+            <!-- 展品详情 -->
+            <div id="exhibit-detail">
+                <h2 id="exhibit-name">👆 请选择一个展品</h2>
+                <p id="exhibit-principle">点击左侧展品，开始探究之旅</p>
+                <div id="exhibit-simulation"></div>
+            </div>
+
+            <!-- 探究式学习引导 -->
+            <div class="inquiry-section">
+                <h3>🧠 探究引导</h3>
+                <div id="inquiry-step">
+                    <p id="step-description">选择展品后，智能体将引导你一步步探究</p>
+                </div>
+                <div class="inquiry-actions">
+                    <button id="action-btn" disabled>开始探究</button>
+                </div>
+            </div>
+
+            <!-- 对话记录 -->
+            <div class="chat-section">
+                <h3>💬 对话记录</h3>
+                <div id="chat-log">
+                    <div class="chat-message system">👋 你好！我是探究式学习智能体，选择展品后我来引导你探究。</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
